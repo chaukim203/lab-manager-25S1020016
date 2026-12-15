@@ -8,6 +8,9 @@ thiet_bi = [
 
 
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
+    if not isinstance(so_ngay, int) or so_ngay <= 0:
+        return False
+    
     for tb in thiet_bi:
         if tb["ma"] == ma_tb:
             if tb["nguoi_muon"] is not None:
